@@ -1,0 +1,143 @@
+/* 1. Umumiy sozlamalar va Box Model */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; /* Padding va Border eniga ta'sir qilmaydi */
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #e0f2fe 0%, #cbd5e1 100%);
+    min-height: 120vh; /* Scroll bo'lishi uchun balandlik */
+    color: #333;
+}
+
+/* 2. Header: Position Sticky va Text-align */
+.main-header {
+    position: sticky;
+    top: 0;
+    z-index: 1000; /* Elementlar ustida turishi uchun */
+    background-color: #3b82f6; /* Moviy rang */
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.main-header h1 {
+    color: white;
+    margin-bottom: 10px;
+}
+
+.nav-link {
+    list-style: none;
+}
+
+.nav-link li {
+    display: inline-block; /* Yonma-yon turishi uchun */
+    margin: 0 15px;
+}
+
+.nav-link a {
+    color: white;
+    text-decoration: none; /* Link chizig'ini olib tashlash */
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.nav-link a:hover {
+    text-decoration: underline; /* Hover pseudo-klassi */
+    opacity: 0.8;
+}
+
+/* 3. Profil Container: Markazlashtirish */
+.profile-container {
+    padding: 50px 20px;
+    text-align: center; /* Kartani markazga suradi */
+    position: static; /* Position static talabi */
+}
+
+.profile-card {
+    display: inline-block;
+    background: white;
+    width: 320px;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    position: relative; /* Position relative talabi */
+}
+
+.profile-card img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid #f3f4f6;
+    margin-bottom: 15px;
+}
+
+.btn-contact {
+    margin-top: 20px;
+    padding: 10px 25px;
+    background-color: #3b82f6;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+/* 4. Info Section: Float, Width va Overflow */
+.info-section {
+    max-width: 900px;
+    margin: 40px auto; /* Margin shorthand va markazlash */
+    padding: 20px;
+}
+
+.info-box {
+    background: white;
+    padding: 20px;
+    border: 1px solid #e5e7eb;
+    border-radius: 10px;
+    height: 160px; /* Belgilangan balandlik */
+    overflow: auto; /* Matn sig'masa scroll chiqadi */
+}
+
+.left-box {
+    width: 48%;
+    float: left; /* Chapga surish */
+}
+
+.right-box {
+    width: 48%;
+    float: right; /* O'ngga surish */
+    text-align: left;
+}
+
+.clear {
+    clear: both; /* Float ta'sirini tozalash */
+}
+
+.center-box {
+    width: 60%;
+    margin: 20px auto; /* Pastdagi blokni o'rtaga qo'yish */
+    text-align: center;
+}
+
+/* 5. Footer: Position Fixed */
+.main-footer {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background-color: #3b82f6;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    z-index: 1000;
+}
+
+/* Ro'yxatlar uchun kichik tuzatish */
+.info-box ul {
+    list-style-position: inside;
+    margin-top: 10px;
+}
